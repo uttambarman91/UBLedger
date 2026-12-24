@@ -25,3 +25,15 @@ https://sites.google.com/view/uttambarman
 - Firebase
 - Room Database
 - JSON
+## 📱 Screenshots
+
+<table>
+<tr>
+<td><img src="home_create.jpg" width="250"></td>
+<td><img src="add_record.jpg" width="250"></td>
+</tr>
+
+<tr>
+<td><img src="add_list.jpg" width="250"></td>
+</tr>
+</table>
